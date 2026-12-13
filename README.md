@@ -6,6 +6,9 @@ Firmware for the custom DIY 5V Addressable RGB (ARGB) hub powering [**FMZK-AURA*
 
 ## Behind the Scenes: Hardware & Firmware Architecture
 
+<img width="4080" height="2296" alt="fmzk-aura" src="https://github.com/user-attachments/assets/7c358c4d-8d5d-4a48-8349-8d634b5fc1e2" />
+<img width="2971" height="1672" alt="promicro" src="https://github.com/user-attachments/assets/ace5b5da-e9df-4932-a300-9cc7b812cdb6" />
+
 ### 1. Hardware & Pinout Mapping
 The controller drives two independent `WS2812B` (`GRB` color order) data channels mapped into a single contiguous `36`-LED memory buffer (`CRGB leds[36]`):
 
